@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-11-27T19:46:45.129Z",
+  "updated_at": "2026-11-28T18:39:34.354Z",
   "items": [
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
+      "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
+      "pubDate": "Sat, 28 Nov 2026 13:34:50 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
+      "pubDate": "Sat, 28 Nov 2026 07:39:26 -0500",
+      "source": "NPR"
+    },
     {
       "title": "Jensen Huang&apos;s return did little to ease AI jitters. We used the weakness to buy",
       "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
@@ -36,24 +66,6 @@
       "link": "https://www.washingtonpost.com/technology/2026/11/27/what-jensen-huang-does-next-could-shape-global-race-ai-dominance/",
       "pubDate": "Fri, 27 Nov 2026 10:00:00 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "pubDate": "Fri, 27 Nov 2026 07:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to &apos;fish for bargains&apos;",
-      "link": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "pubDate": "Thu, 26 Nov 2026 12:22:25 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Here’s Everything You Can Do With With the New Gemini AI on Android Auto",
-      "link": "https://www.wired.com/story/heres-everything-you-can-do-with-with-the-new-gemini-ai-on-android-auto/",
-      "pubDate": "Thu, 26 Nov 2026 12:00:00 +0000",
-      "source": "Wired"
     },
     {
       "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
@@ -116,18 +128,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "pubDate": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "pubDate": "Wed, 25 Nov 2026 14:10:18 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "What to know before using AI agents for Black Friday shopping",
       "link": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
       "pubDate": "Wed, 25 Nov 2026 08:51:56 -0500",
@@ -150,18 +150,6 @@
       "link": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
       "pubDate": "Tue, 24 Nov 2026 10:45:05 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Doctors who disagree with AI could face legal jeopardy",
-      "link": "https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger",
-      "pubDate": "Mon, 23 Nov 2026 10:25:06 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Google employees protest AI in schools policy",
-      "link": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
-      "pubDate": "Sat, 21 Nov 2026 17:01:40 -0500",
-      "source": "NPR"
     }
   ]
 }
