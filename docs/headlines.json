@@ -1,41 +1,161 @@
 {
-  "updated_at": "2026-11-29T18:58:54.422Z",
+  "updated_at": "2026-11-30T23:53:55.308Z",
   "items": [
+    {
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "pubDate": "Mon, 30 Nov 2026 23:39:36 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "pubDate": "2026-11-30T18:06:28-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Exclusive: New FBI program targets AI cyberattacks",
+      "link": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+      "pubDate": "Mon, 30 Nov 2026 22:32:40 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "pubDate": "2026-11-30T15:32:52-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
+      "link": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
+      "pubDate": "Mon, 30 Nov 2026 20:30:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Anthropic CEO delays model training, urges AI guardrails",
+      "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+      "pubDate": "Mon, 30 Nov 2026 20:12:21 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Anthropic has found a theoretical way to crack advanced encryption",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+      "pubDate": "Mon, 30 Nov 2026 15:10:35 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "pubDate": "2026-11-30T14:14:07-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+      "pubDate": "Mon, 30 Nov 2026 18:02:03 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "UK says cyberattack on pensions department was &#8216;AI-enabled&#8217;",
+      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "pubDate": "Mon, 30 Nov 2026 17:28:24 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google backtracks on controversial AI training policy",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "pubDate": "Mon, 30 Nov 2026 16:44:41 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+      "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+      "pubDate": "Mon, 30 Nov 2026 16:01:13 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "pubDate": "Mon, 30 Nov 2026 15:59:45 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "pubDate": "Mon, 30 Nov 2026 15:09:23 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+      "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+      "pubDate": "Mon, 30 Nov 2026 11:54:51 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "He’s sounding the alarm about AI destroying the American Dream",
+      "link": "https://www.washingtonpost.com/technology/2026/11/30/sounding-alarm-about-ai-destroying-american-dream/",
+      "pubDate": "Mon, 30 Nov 2026 10:00:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Who will clean up when AI data centers become obsolete?",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+      "pubDate": "Mon, 30 Nov 2026 05:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "pubDate": "Mon, 30 Nov 2026 08:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "pubDate": "Mon, 30 Nov 2026 07:20:26 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "pubDate": "Mon, 30 Nov 2026 07:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’",
+      "link": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/",
+      "pubDate": "Sun, 29 Nov 2026 19:30:00 +0000",
+      "source": "The Washington Post"
+    },
     {
       "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
       "link": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
       "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-      "pubDate": "Sun, 29 Nov 2026 06:00:02 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "pubDate": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "pubDate": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "pubDate": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
@@ -50,93 +170,15 @@
       "source": "NPR"
     },
     {
-      "title": "Jensen Huang&apos;s return did little to ease AI jitters. We used the weakness to buy",
-      "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "pubDate": "Fri, 27 Nov 2026 18:46:20 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "pubDate": "Fri, 27 Nov 2026 16:43:14 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-      "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "pubDate": "Fri, 27 Nov 2026 14:52:40 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
-      "link": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
-      "pubDate": "Fri, 27 Nov 2026 12:00:22 GMT",
-      "source": "CNBC"
+      "title": "AI-generated political ads didn&apos;t sway voters but they&apos;re probably not going anywhere",
+      "link": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
+      "pubDate": "Fri, 27 Nov 2026 16:58:19 -0500",
+      "source": "NPR"
     },
     {
       "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
       "link": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
       "pubDate": "Thu, 26 Nov 2026 11:00:04 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "How to talk AI around the Thanksgiving table",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6053216/how-to-talk-ai-around-the-thanksgiving-table",
-      "pubDate": "Wed, 25 Nov 2026 16:33:59 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Anthropic’s Stock Debut Could Hurt Tech Start-Ups",
-      "link": "https://www.nytimes.com/2026/11/25/technology/anthropic-stock-tech-start-ups.html",
-      "pubDate": "Wed, 25 Nov 2026 21:30:58 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "pubDate": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "\"The flashing red lights couldn't be brighter\": Democrats demand new restrictions on AI",
-      "link": "https://www.axios.com/2026/11/25/democrats-ai-safety-restrictions-openai-anthropic-axios",
-      "pubDate": "Wed, 25 Nov 2026 20:19:21 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "pubDate": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
-      "link": "https://www.axios.com/2026/11/25/anthropic-dario-amodei-ai-free-will-contro-axios",
-      "pubDate": "Wed, 25 Nov 2026 19:28:00 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "What to know before using AI agents for Black Friday shopping",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
-      "pubDate": "Wed, 25 Nov 2026 08:51:56 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Rival AI leaders push back against Anthropic vision of surrendering human agency to AI",
-      "link": "https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will",
-      "pubDate": "Wed, 25 Nov 2026 10:01:09 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "OpenAI Engineer Secretly Recorded Dozens of Meetings, Prosecutors Say",
-      "link": "https://www.nytimes.com/2026/11/23/technology/openai-engineer-secret-recordings.html",
-      "pubDate": "Tue, 24 Nov 2026 21:09:25 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "Scoop: Anthropic and OpenAI employees fear unreleased AI models are too unsafe to release",
-      "link": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-      "pubDate": "Tue, 24 Nov 2026 10:45:05 +0000",
       "source": "Axios"
     }
   ]
