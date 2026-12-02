@@ -1,17 +1,131 @@
 {
-  "updated_at": "2026-11-30T23:53:55.308Z",
+  "updated_at": "2026-12-02T08:26:45.372Z",
   "items": [
     {
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "pubDate": "Mon, 30 Nov 2026 23:39:36 GMT",
+      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "pubDate": "Wed, 02 Dec 2026 05:22:51 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "pubDate": "Tue, 01 Dec 2026 23:53:46 GMT",
       "source": "CNBC"
     },
     {
-      "title": "A mystery cybersecurity paper is sowing panic in the AI world",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "pubDate": "2026-11-30T18:06:28-05:00",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "pubDate": "Tue, 01 Dec 2026 23:25:16 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "pubDate": "2026-12-01T17:15:33-05:00",
       "source": "The Verge"
+    },
+    {
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "pubDate": "Tue, 01 Dec 2026 21:21:29 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "pubDate": "2026-12-01T16:07:43-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "pubDate": "2026-12-01T15:45:10-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "pubDate": "Tue, 01 Dec 2026 19:38:52 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+      "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "pubDate": "Tue, 01 Dec 2026 19:11:39 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "pubDate": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "pubDate": "Tue, 01 Dec 2026 18:37:32 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "pubDate": "Tue, 01 Dec 2026 17:45:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "pubDate": "Tue, 01 Dec 2026 17:35:16 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "US judge admonishes lawyer who &#8216;almost entirely depended&#8217; on real-time AI use in court",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "pubDate": "Tue, 01 Dec 2026 17:15:52 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "pubDate": "Tue, 01 Dec 2026 16:08:37 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "pubDate": "Tue, 01 Dec 2026 15:18:24 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "pubDate": "Tue, 01 Dec 2026 14:32:54 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Microsoft AI chief reveals when AI development should stop",
+      "link": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+      "pubDate": "Tue, 01 Dec 2026 10:00:09 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "pubDate": "Tue, 01 Dec 2026 01:21:51 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "AI finds a theoretical weakness in U.S. government recommended encryption",
+      "link": "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
+      "pubDate": "Tue, 01 Dec 2026 00:24:31 +0000",
+      "source": "The Washington Post"
     },
     {
       "title": "Exclusive: New FBI program targets AI cyberattacks",
@@ -20,34 +134,10 @@
       "source": "Axios"
     },
     {
-      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "pubDate": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "pubDate": "Mon, 30 Nov 2026 21:16:20 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "pubDate": "2026-11-30T15:32:52-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "Anthropic CEO says Congress should act to slow down self-improving AI",
       "link": "https://www.washingtonpost.com/technology/2026/11/30/anthropic-ceo-says-congress-should-act-slow-down-self-improving-ai/",
       "pubDate": "Mon, 30 Nov 2026 20:30:00 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "Anthropic CEO delays model training, urges AI guardrails",
-      "link": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
-      "pubDate": "Mon, 30 Nov 2026 20:12:21 +0000",
-      "source": "Axios"
     },
     {
       "title": "Anthropic has found a theoretical way to crack advanced encryption",
@@ -56,63 +146,15 @@
       "source": "NPR"
     },
     {
-      "title": "OpenAI&#8217;s latest model cracked a  historical mystery. That&#8217;s a warning for the future.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "pubDate": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "pubDate": "2026-11-30T14:14:07-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
       "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
       "pubDate": "Mon, 30 Nov 2026 18:02:03 +0000",
       "source": "Wired"
     },
     {
-      "title": "UK says cyberattack on pensions department was &#8216;AI-enabled&#8217;",
-      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "pubDate": "Mon, 30 Nov 2026 17:28:24 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "pubDate": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Google backtracks on controversial AI training policy",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "pubDate": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
       "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
       "pubDate": "Mon, 30 Nov 2026 16:01:13 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "pubDate": "Mon, 30 Nov 2026 15:59:45 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "pubDate": "Mon, 30 Nov 2026 15:09:23 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
-      "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
-      "pubDate": "Mon, 30 Nov 2026 11:54:51 GMT",
       "source": "CNBC"
     },
     {
@@ -128,36 +170,6 @@
       "source": "NPR"
     },
     {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "pubDate": "Mon, 30 Nov 2026 08:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-      "pubDate": "Mon, 30 Nov 2026 07:20:26 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "pubDate": "Mon, 30 Nov 2026 07:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’",
-      "link": "https://www.washingtonpost.com/politics/2026/11/29/fox-news-host-refers-ai-after-trump-criticized-her-not-saying-super-intelligence/",
-      "pubDate": "Sun, 29 Nov 2026 19:30:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
-      "link": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
-      "pubDate": "Sun, 29 Nov 2026 18:30:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
       "title": "Rumors swirl that AI models have already cracked math secrets too dangerous to publish",
       "link": "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np",
       "pubDate": "Sat, 28 Nov 2026 13:34:50 +0000",
@@ -168,18 +180,6 @@
       "link": "https://www.npr.org/2026/11/28/nx-s1-6053019/did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-out",
       "pubDate": "Sat, 28 Nov 2026 07:39:26 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "AI-generated political ads didn&apos;t sway voters but they&apos;re probably not going anywhere",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6045833/ai-political-ads-deepfake-voters-data-campaigns",
-      "pubDate": "Fri, 27 Nov 2026 16:58:19 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Cookbook GPT: When AI becomes a Thanksgiving sous-chef",
-      "link": "https://www.axios.com/2026/11/26/ai-thanksgiving-meals-chefs",
-      "pubDate": "Thu, 26 Nov 2026 11:00:04 +0000",
-      "source": "Axios"
     }
   ]
 }
