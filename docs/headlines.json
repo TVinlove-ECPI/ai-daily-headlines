@@ -1,29 +1,119 @@
 {
-  "updated_at": "2026-12-03T13:04:35.764Z",
+  "updated_at": "2026-12-04T19:34:43.005Z",
   "items": [
     {
-      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
-      "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-      "pubDate": "Thu, 03 Dec 2026 12:23:38 +0000",
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "pubDate": "Fri, 04 Dec 2026 18:17:29 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "pubDate": "Fri, 04 Dec 2026 17:33:51 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Fears over OpenAI&apos;s revenue target weighs on Nasdaq futures",
+      "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+      "pubDate": "Fri, 04 Dec 2026 15:19:13 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "pubDate": "2026-12-04T08:57:34-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "pubDate": "Fri, 04 Dec 2026 13:57:27 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "pubDate": "Fri, 04 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
+      "pubDate": "Fri, 04 Dec 2026 04:42:10 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
+      "pubDate": "Fri, 04 Dec 2026 04:42:05 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "pubDate": "Fri, 04 Dec 2026 02:14:38 +0000",
       "source": "The New York Times"
     },
     {
-      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-      "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-      "pubDate": "Thu, 03 Dec 2026 12:07:42 GMT",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "pubDate": "Fri, 04 Dec 2026 01:49:17 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "pubDate": "Thu, 03 Dec 2026 11:47:35 GMT",
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract developers",
+      "link": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html",
+      "pubDate": "Thu, 03 Dec 2026 23:53:46 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "pubDate": "2026-12-03T05:28:30-05:00",
-      "source": "The Verge"
+      "title": "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
+      "link": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
+      "pubDate": "Thu, 03 Dec 2026 23:52:28 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "link": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "pubDate": "Thu, 03 Dec 2026 20:29:08 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "The most important indicator in AI hasn&#8217;t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "pubDate": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "pubDate": "Thu, 03 Dec 2026 19:07:46 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "source": "Wired"
     },
     {
       "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
@@ -32,34 +122,10 @@
       "source": "Axios"
     },
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "pubDate": "Thu, 03 Dec 2026 02:10:36 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "pubDate": "Thu, 03 Dec 2026 01:44:59 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
       "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
       "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-      "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
-      "pubDate": "Wed, 02 Dec 2026 21:28:43 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Bernie Sanders declares AI a &#8216;national emergency&#8217; and calls upon Congress to &#8216;prevent a catastrophe for humanity&#8217;",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "pubDate": "Wed, 02 Dec 2026 20:46:53 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
@@ -68,40 +134,10 @@
       "source": "Wired"
     },
     {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "pubDate": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "pubDate": "2026-12-02T14:01:43-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
       "link": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
       "pubDate": "Wed, 02 Dec 2026 18:37:51 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "pubDate": "Wed, 02 Dec 2026 17:02:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "pubDate": "Wed, 02 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
-      "source": "Wired"
     },
     {
       "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
@@ -122,58 +158,10 @@
       "source": "Axios"
     },
     {
-      "title": "Scoop: Sen. Bernie Sanders will declare AI a national emergency on the Senate floor Wednesday",
-      "link": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
-      "pubDate": "Wed, 02 Dec 2026 10:00:10 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "Why Nvidia&apos;s AI chips matter to China&apos;s military, according to an expert",
       "link": "https://www.npr.org/2026/12/02/nx-s1-6060252/nvidia-ai-chips-china-military-national-security",
       "pubDate": "Wed, 02 Dec 2026 04:42:54 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
-      "link": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
-      "pubDate": "Wed, 02 Dec 2026 05:22:51 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-      "pubDate": "Tue, 01 Dec 2026 23:53:46 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
-      "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-      "pubDate": "Tue, 01 Dec 2026 19:11:39 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-      "pubDate": "Tue, 01 Dec 2026 17:45:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "pubDate": "Tue, 01 Dec 2026 17:35:16 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "pubDate": "Tue, 01 Dec 2026 16:08:37 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-      "pubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
-      "source": "Wired"
     },
     {
       "title": "Canadian government detects suspected AI-assisted cyberattack",
