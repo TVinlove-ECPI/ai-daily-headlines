@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-05T19:02:04.976Z",
+  "updated_at": "2026-12-06T19:01:00.995Z",
   "items": [
+    {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "pubDate": "Sun, 06 Dec 2026 17:05:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "pubDate": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "pubDate": "2026-12-06T11:21:15-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Exclusive: The NSA's secret scramble to slow down AI",
+      "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+      "pubDate": "Sun, 06 Dec 2026 14:10:36 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+      "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
+      "pubDate": "Sun, 06 Dec 2026 14:00:07 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+      "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "pubDate": "2026-12-05T14:49:32-05:00",
+      "source": "The Verge"
+    },
     {
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -56,40 +116,10 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "pubDate": "2026-12-04T18:32:35-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "Business leaders warn AI boom could be leaving Black Americans behind",
       "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
       "pubDate": "Fri, 04 Dec 2026 21:24:04 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "pubDate": "Fri, 04 Dec 2026 20:51:32 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Fears over OpenAI&apos;s revenue target weighs on Nasdaq futures",
-      "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
-      "pubDate": "Fri, 04 Dec 2026 15:19:13 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "AI Kids Toys Are Close to Extinction This Christmas",
@@ -150,36 +180,6 @@
       "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
       "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
-      "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
-      "pubDate": "Thu, 03 Dec 2026 06:48:42 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "pubDate": "Thu, 03 Dec 2026 00:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
-      "link": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
-      "pubDate": "Wed, 02 Dec 2026 18:37:51 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
-      "link": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
-      "pubDate": "Wed, 02 Dec 2026 10:39:56 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Trump's roadmap to paying for medical AI",
-      "link": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
-      "pubDate": "Wed, 02 Dec 2026 10:30:35 +0000",
-      "source": "Axios"
     }
   ]
 }
