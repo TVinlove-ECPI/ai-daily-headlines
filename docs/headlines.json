@@ -1,23 +1,53 @@
 {
-  "updated_at": "2026-12-06T19:01:00.995Z",
+  "updated_at": "2026-12-08T00:17:32.550Z",
   "items": [
     {
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai&#8217;s role in scaling robotaxis",
-      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "pubDate": "Sun, 06 Dec 2026 17:05:00 +0000",
+      "title": "How One Man Uses Claude as His Secret Dating Coach",
+      "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "pubDate": "Mon, 07 Dec 2026 21:32:50 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Nvidia&#8217;s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "pubDate": "Mon, 07 Dec 2026 21:23:35 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "pubDate": "Sun, 06 Dec 2026 16:32:36 +0000",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "pubDate": "Mon, 07 Dec 2026 20:00:00 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "pubDate": "2026-12-06T11:21:15-05:00",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "pubDate": "2026-12-07T13:26:12-05:00",
       "source": "The Verge"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "pubDate": "Mon, 07 Dec 2026 15:47:33 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
+      "link": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption",
+      "pubDate": "Mon, 07 Dec 2026 10:55:06 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "&apos;AI is not the 4th branch of government&apos;: A lawmaker wants to set limits",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "pubDate": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "pubDate": "Sun, 06 Dec 2026 21:42:49 +0000",
+      "source": "TechCrunch"
     },
     {
       "title": "Exclusive: The NSA's secret scramble to slow down AI",
@@ -50,34 +80,10 @@
       "source": "CNBC"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "pubDate": "Sat, 05 Dec 2026 20:22:40 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "pubDate": "2026-12-05T14:49:32-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "pubDate": "Sat, 05 Dec 2026 18:51:03 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
       "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
       "pubDate": "Sat, 05 Dec 2026 18:50:58 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "pubDate": "Sat, 05 Dec 2026 16:15:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
@@ -110,12 +116,6 @@
       "source": "CNBC"
     },
     {
-      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "pubDate": "Sat, 05 Dec 2026 00:14:47 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Business leaders warn AI boom could be leaving Black Americans behind",
       "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
       "pubDate": "Fri, 04 Dec 2026 21:24:04 GMT",
@@ -143,12 +143,6 @@
       "title": "NSA says AI labs have discovered vulnerabilities in encryption tools",
       "link": "https://www.npr.org/2026/12/04/nx-s1-6064015/nsa-says-ai-labs-have-discovered-vulnerabilities-in-encryption-tools",
       "pubDate": "Fri, 04 Dec 2026 04:42:10 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Professor discusses the efforts underway to prepare for AI that can crack encryptions",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6063612/professor-discusses-the-efforts-underway-to-prepare-for-ai-that-can-crack-encryptions",
-      "pubDate": "Fri, 04 Dec 2026 04:42:05 -0500",
       "source": "NPR"
     },
     {
@@ -180,6 +174,12 @@
       "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
       "pubDate": "Thu, 03 Dec 2026 14:00:00 +0000",
       "source": "Wired"
+    },
+    {
+      "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+      "link": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+      "pubDate": "Thu, 03 Dec 2026 06:48:42 +0000",
+      "source": "Axios"
     }
   ]
 }
