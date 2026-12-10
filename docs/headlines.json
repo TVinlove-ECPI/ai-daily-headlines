@@ -1,65 +1,161 @@
 {
-  "updated_at": "2026-12-08T22:11:35.373Z",
+  "updated_at": "2026-12-10T01:15:48.304Z",
   "items": [
     {
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "pubDate": "2026-12-08T16:31:00-05:00",
+      "title": "Nvidia cuts Jensen Huang&apos;s pay to $1 after affair and return to AI chipmaker",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+      "pubDate": "Wed, 09 Dec 2026 18:47:39 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "pubDate": "2026-12-09T18:19:04-05:00",
       "source": "The Verge"
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "pubDate": "Tue, 08 Dec 2026 20:32:13 +0000",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "pubDate": "Wed, 09 Dec 2026 23:12:12 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "pubDate": "Wed, 09 Dec 2026 22:19:32 +0000",
       "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "pubDate": "Wed, 09 Dec 2026 21:40:03 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "A week of uncertainty in tech after NSA and AI companies warn about internet encryption",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6069845/a-week-of-uncertainty-in-tech-after-nsa-and-ai-companies-warn-about-internet-encryption",
+      "pubDate": "Wed, 09 Dec 2026 16:38:31 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "pubDate": "Wed, 09 Dec 2026 21:17:22 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+      "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "pubDate": "Wed, 09 Dec 2026 20:08:15 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "pubDate": "Wed, 09 Dec 2026 20:04:30 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "pubDate": "Wed, 09 Dec 2026 19:11:23 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "pubDate": "Wed, 09 Dec 2026 19:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Palo Alto CEO calls post-quantum cryptography shift a &apos;Y2K event&apos; as AI strains cyber teams",
+      "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+      "pubDate": "Wed, 09 Dec 2026 18:46:44 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "pubDate": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "pubDate": "Wed, 09 Dec 2026 17:40:51 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Anthropic bans Claude from being used to crack encryption",
+      "link": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/",
+      "pubDate": "Wed, 09 Dec 2026 17:26:41 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+      "pubDate": "Wed, 09 Dec 2026 14:31:10 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "link": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+      "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+      "pubDate": "Wed, 09 Dec 2026 13:53:08 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+      "link": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/",
+      "pubDate": "Wed, 09 Dec 2026 12:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "pubDate": "Wed, 09 Dec 2026 11:45:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+      "link": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+      "pubDate": "Wed, 09 Dec 2026 10:00:06 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
+      "link": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread",
+      "pubDate": "Wed, 09 Dec 2026 10:00:06 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "pubDate": "Tue, 08 Dec 2026 20:05:27 -0500",
+      "source": "NPR"
     },
     {
       "title": "Nuclear arms control advocates have a warning for AI researchers",
       "link": "https://www.washingtonpost.com/national-security/2026/12/08/nuclear-arms-control-advocates-have-warning-ai-researchers/",
       "pubDate": "Tue, 08 Dec 2026 20:00:00 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "pubDate": "Tue, 08 Dec 2026 19:52:12 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "pubDate": "Tue, 08 Dec 2026 19:45:07 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "pubDate": "2026-12-08T13:21:20-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "pubDate": "Tue, 08 Dec 2026 18:04:02 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "pubDate": "Tue, 08 Dec 2026 18:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Canva’s new AI agent can design across its entire platform",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "pubDate": "2026-12-08T13:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Microsoft president says AI is &apos;slipping beyond our control,&apos; calls for safety regulation",
-      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "pubDate": "Tue, 08 Dec 2026 17:13:26 GMT",
-      "source": "CNBC"
     },
     {
       "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
@@ -80,106 +176,10 @@
       "source": "Axios"
     },
     {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI&#8217;s fundamental cybersecurity problem",
-      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "pubDate": "Tue, 08 Dec 2026 16:41:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "pubDate": "Tue, 08 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Some AI may be too dangerous for private firms to possess, Microsoft says",
       "link": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
       "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "pubDate": "Tue, 08 Dec 2026 08:53:06 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "How One Man Uses Claude as His Secret Dating Coach",
-      "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
-      "pubDate": "Mon, 07 Dec 2026 21:32:50 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
-      "link": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption",
-      "pubDate": "Mon, 07 Dec 2026 10:55:06 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "&apos;AI is not the 4th branch of government&apos;: A lawmaker wants to set limits",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-      "pubDate": "Mon, 07 Dec 2026 05:00:00 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Exclusive: The NSA's secret scramble to slow down AI",
-      "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-      "pubDate": "Sun, 06 Dec 2026 14:10:36 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
-      "link": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic",
-      "pubDate": "Sun, 06 Dec 2026 14:00:07 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-      "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-      "pubDate": "Sun, 06 Dec 2026 10:24:14 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-      "pubDate": "Sun, 06 Dec 2026 06:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
-      "link": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-      "pubDate": "Sat, 05 Dec 2026 18:50:58 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "pubDate": "Sat, 05 Dec 2026 15:23:35 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "AI notetakers are spreading at work. The legal risks are growing",
-      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "pubDate": "Sat, 05 Dec 2026 14:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "pubDate": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Bloomberg News&apos; David Pan on Bitcoin&apos;s crash and AI threats to crypto security",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
-      "pubDate": "Sat, 05 Dec 2026 07:40:03 -0500",
-      "source": "NPR"
     }
   ]
 }
