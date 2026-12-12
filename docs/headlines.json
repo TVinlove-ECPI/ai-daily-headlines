@@ -1,17 +1,95 @@
 {
-  "updated_at": "2026-12-11T04:06:27.063Z",
+  "updated_at": "2026-12-12T03:56:00.198Z",
   "items": [
     {
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "pubDate": "2026-12-10T16:59:56-05:00",
+      "title": "Trump orders accelerated effort to use AI to protect against cyberattacks",
+      "link": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/",
+      "pubDate": "Fri, 11 Dec 2026 22:40:13 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+      "link": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
+      "pubDate": "Fri, 11 Dec 2026 22:01:06 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Bipartisan AI safeguards jammed by Congress",
+      "link": "https://www.axios.com/2026/12/11/bipartisan-ai-safeguards-jammed-by-congress",
+      "pubDate": "Fri, 11 Dec 2026 20:37:21 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "pubDate": "Fri, 11 Dec 2026 19:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "pubDate": "2026-12-11T14:00:00-05:00",
       "source": "The Verge"
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "pubDate": "2026-12-10T16:28:16-05:00",
-      "source": "The Verge"
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "pubDate": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic co-founder gifts shares to U.S. children",
+      "link": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
+      "pubDate": "Fri, 11 Dec 2026 15:47:28 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "pubDate": "Fri, 11 Dec 2026 15:29:07 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Why taxing AI energy use could gain steam",
+      "link": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam",
+      "pubDate": "Fri, 11 Dec 2026 13:44:33 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "pubDate": "Fri, 11 Dec 2026 12:42:27 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
+      "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "pubDate": "Fri, 11 Dec 2026 10:42:35 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "State medical boards push for AI oversight",
+      "link": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
+      "pubDate": "Fri, 11 Dec 2026 10:30:03 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "pubDate": "Fri, 11 Dec 2026 06:00:01 GMT",
+      "source": "CNBC"
     },
     {
       "title": "Google engineer resigns over ‘reckless pace of AI development’",
@@ -24,12 +102,6 @@
       "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
       "pubDate": "Thu, 10 Dec 2026 21:09:57 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "pubDate": "2026-12-10T14:29:32-05:00",
-      "source": "The Verge"
     },
     {
       "title": "Gemini in Chrome can now automatically apply saved AI skills",
@@ -48,24 +120,6 @@
       "link": "https://www.washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai/",
       "pubDate": "Thu, 10 Dec 2026 17:51:12 +0000",
       "source": "The Washington Post"
-    },
-    {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "pubDate": "Thu, 10 Dec 2026 16:39:55 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
-      "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      "pubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "pubDate": "Thu, 10 Dec 2026 15:20:13 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
@@ -92,12 +146,6 @@
       "source": "Axios"
     },
     {
-      "title": "Scoop: Hidden AI hacking wave hits thousands, far exceeding public disclosures",
-      "link": "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
-      "pubDate": "Thu, 10 Dec 2026 10:10:05 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
       "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
       "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
@@ -116,28 +164,10 @@
       "source": "NPR"
     },
     {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "pubDate": "Wed, 09 Dec 2026 23:12:12 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
-      "pubDate": "Wed, 09 Dec 2026 21:40:03 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "A week of uncertainty in tech after NSA and AI companies warn about internet encryption",
       "link": "https://www.npr.org/2026/12/09/nx-s1-6069845/a-week-of-uncertainty-in-tech-after-nsa-and-ai-companies-warn-about-internet-encryption",
       "pubDate": "Wed, 09 Dec 2026 16:38:31 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
-      "source": "Wired"
     },
     {
       "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
@@ -146,40 +176,10 @@
       "source": "The New York Times"
     },
     {
-      "title": "Palo Alto CEO calls post-quantum cryptography shift a &apos;Y2K event&apos; as AI strains cyber teams",
-      "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-      "pubDate": "Wed, 09 Dec 2026 18:46:44 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "pubDate": "Wed, 09 Dec 2026 17:40:51 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Anthropic bans Claude from being used to crack encryption",
-      "link": "https://www.washingtonpost.com/technology/2026/12/09/anthropic-restricts-claude-building-new-ways-break-encrypted-code/",
-      "pubDate": "Wed, 09 Dec 2026 17:26:41 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
-      "link": "https://www.wired.com/review/amazon-bee-eclipse/",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "pubDate": "Wed, 09 Dec 2026 13:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
-      "link": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
-      "pubDate": "Wed, 09 Dec 2026 10:00:06 +0000",
-      "source": "Axios"
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "pubDate": "Tue, 08 Dec 2026 20:05:27 -0500",
+      "source": "NPR"
     }
   ]
 }
