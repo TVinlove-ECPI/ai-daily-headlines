@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-12T03:56:00.198Z",
+  "updated_at": "2026-12-13T02:31:58.317Z",
   "items": [
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "pubDate": "2026-12-12T14:13:02-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "pubDate": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "pubDate": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "pubDate": "2026-12-12T12:24:57-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+      "link": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+      "pubDate": "Sat, 12 Dec 2026 13:43:03 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Hackers target state services like payroll and unemployment as AI exposes flaws",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6073189/hackers-target-state-services-like-payroll-and-unemployment-as-ai-exposes-flaws",
+      "pubDate": "Sat, 12 Dec 2026 07:40:39 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "pubDate": "2026-12-12T07:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI-fueled chaos marches into everyday life",
+      "link": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
+      "pubDate": "Sat, 12 Dec 2026 11:00:05 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "pubDate": "Sat, 12 Dec 2026 06:00:01 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "Trump orders accelerated effort to use AI to protect against cyberattacks",
       "link": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/",
@@ -24,12 +84,6 @@
       "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
       "pubDate": "Fri, 11 Dec 2026 19:00:01 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "pubDate": "2026-12-11T14:00:00-05:00",
-      "source": "The Verge"
     },
     {
       "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
@@ -74,12 +128,6 @@
       "source": "Axios"
     },
     {
-      "title": "State medical boards push for AI oversight",
-      "link": "https://www.axios.com/2026/12/11/clinical-ai-state-guardrails-medical-boards",
-      "pubDate": "Fri, 11 Dec 2026 10:30:03 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
@@ -92,69 +140,9 @@
       "source": "CNBC"
     },
     {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "pubDate": "Thu, 10 Dec 2026 21:14:59 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-      "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-      "pubDate": "Thu, 10 Dec 2026 21:09:57 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "pubDate": "Thu, 10 Dec 2026 18:49:39 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "pubDate": "Thu, 10 Dec 2026 18:38:50 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Senate Democrats propose creating a joint select committee on AI",
-      "link": "https://www.washingtonpost.com/nation/2026/12/10/senate-democrats-move-create-joint-select-committee-ai/",
-      "pubDate": "Thu, 10 Dec 2026 17:51:12 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "Time magazine names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-      "link": "https://www.washingtonpost.com/technology/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-its-2026-person-year/",
-      "pubDate": "Thu, 10 Dec 2026 15:05:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 +0000",
-      "source": "Wired"
-    },
-    {
       "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
       "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
       "pubDate": "Thu, 10 Dec 2026 13:28:56 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Behind the Curtain: Unsafe AI houses",
-      "link": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "pubDate": "Thu, 10 Dec 2026 10:45:33 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "TSMC’s November sales jump as AI chip demand stays strong",
-      "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-      "pubDate": "Thu, 10 Dec 2026 05:56:26 GMT",
       "source": "CNBC"
     },
     {
@@ -176,10 +164,16 @@
       "source": "The New York Times"
     },
     {
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-      "pubDate": "Tue, 08 Dec 2026 20:05:27 -0500",
-      "source": "NPR"
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+      "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "pubDate": "Tue, 08 Dec 2026 17:08:22 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "How One Man Uses Claude as His Secret Dating Coach",
+      "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "pubDate": "Mon, 07 Dec 2026 21:32:50 +0000",
+      "source": "The New York Times"
     }
   ]
 }
