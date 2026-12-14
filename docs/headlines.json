@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-13T02:31:58.317Z",
+  "updated_at": "2026-12-14T02:19:07.848Z",
   "items": [
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "pubDate": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "pubDate": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic CEO Amodei says AI technology is &apos;unpredictable&apos; and industry leaders need to be deeply concerned",
+      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+      "pubDate": "Sun, 13 Dec 2026 15:46:31 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "pubDate": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "pubDate": "Sun, 13 Dec 2026 14:50:37 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "The AI race's ultimate endgame: One company",
+      "link": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
+      "pubDate": "Sun, 13 Dec 2026 13:53:53 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "The left wants AI to reshape America's national security agenda",
+      "link": "https://www.axios.com/2026/12/13/progressives-ai-arms-race-china-warren",
+      "pubDate": "Sun, 13 Dec 2026 13:20:09 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "AI agents are inventing their own languages. Should humans worry?",
+      "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
+      "pubDate": "Sun, 13 Dec 2026 07:15:49 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "pubDate": "Sun, 13 Dec 2026 11:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "This Christmas, AI could spoil Santa's magic",
+      "link": "https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt",
+      "pubDate": "Sun, 13 Dec 2026 11:00:03 +0000",
+      "source": "Axios"
+    },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -44,12 +104,6 @@
       "source": "NPR"
     },
     {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "pubDate": "2026-12-12T07:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "AI-fueled chaos marches into everyday life",
       "link": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life",
       "pubDate": "Sat, 12 Dec 2026 11:00:05 +0000",
@@ -60,18 +114,6 @@
       "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
       "pubDate": "Sat, 12 Dec 2026 06:00:01 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Trump orders accelerated effort to use AI to protect against cyberattacks",
-      "link": "https://www.washingtonpost.com/politics/2026/12/11/trump-orders-accelerated-ai-effort-protect-against-cyberattacks/",
-      "pubDate": "Fri, 11 Dec 2026 22:40:13 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
-      "link": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
-      "pubDate": "Fri, 11 Dec 2026 22:01:06 +0000",
-      "source": "The Washington Post"
     },
     {
       "title": "Bipartisan AI safeguards jammed by Congress",
@@ -92,57 +134,15 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "pubDate": "Fri, 11 Dec 2026 16:05:06 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Anthropic co-founder gifts shares to U.S. children",
-      "link": "https://www.axios.com/2026/12/11/anthropic-shares-trump-announts",
-      "pubDate": "Fri, 11 Dec 2026 15:47:28 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
       "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "pubDate": "Fri, 11 Dec 2026 15:29:07 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Why taxing AI energy use could gain steam",
-      "link": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam",
-      "pubDate": "Fri, 11 Dec 2026 13:44:33 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
       "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
       "pubDate": "Fri, 11 Dec 2026 12:42:27 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Exclusive: AI \"soft nationalization\" hits U.S. security clearance snag",
-      "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-      "pubDate": "Fri, 11 Dec 2026 10:42:35 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "pubDate": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "pubDate": "Fri, 11 Dec 2026 06:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-      "pubDate": "Thu, 10 Dec 2026 13:28:56 GMT",
       "source": "CNBC"
     },
     {
