@@ -2,8 +2,10 @@ name: Daily AI Headlines
 
 on:
   schedule:
-    # 11:00 UTC — adjust the hour if you want it ready earlier/later in your timezone
+    # Runs twice a day (UTC). In Denver in winter that's about 4:00 a.m. and noon;
+    # in summer (daylight saving) it shifts to about 5:00 a.m. and 1:00 p.m.
     - cron: '0 11 * * *'
+    - cron: '0 19 * * *'
   workflow_dispatch: {} # lets you click "Run workflow" manually to test
 
 permissions:
