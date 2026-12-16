@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-15T22:09:00.638Z",
+  "updated_at": "2026-12-16T04:55:23.665Z",
   "items": [
+    {
+      "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
+      "link": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries",
+      "pubDate": "Wed, 16 Dec 2026 00:54:01 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI&apos;s Altman, Brockman try to shape DC&apos;s AI regulation push",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "pubDate": "Tue, 15 Dec 2026 23:41:39 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "Gemini’s computer use is now free on Mac",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -24,12 +48,6 @@
       "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
       "pubDate": "Tue, 15 Dec 2026 19:48:51 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI&apos;s Altman, Brockman try to shape DC&apos;s AI regulation push",
-      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "pubDate": "Tue, 15 Dec 2026 19:05:34 GMT",
-      "source": "CNBC"
     },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -62,22 +80,10 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "pubDate": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
       "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
       "pubDate": "Tue, 15 Dec 2026 13:30:01 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "pubDate": "Tue, 15 Dec 2026 12:41:58 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
@@ -167,12 +173,6 @@
       "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
       "link": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
       "pubDate": "Mon, 14 Dec 2026 10:00:04 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "The AI race's ultimate endgame: One company",
-      "link": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence",
-      "pubDate": "Sun, 13 Dec 2026 13:53:53 +0000",
       "source": "Axios"
     },
     {
