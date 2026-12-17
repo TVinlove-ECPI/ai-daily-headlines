@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-16T20:08:10.265Z",
+  "updated_at": "2026-12-17T00:47:56.166Z",
   "items": [
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "pubDate": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+      "pubDate": "Wed, 16 Dec 2026 18:19:17 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Google will allow students to use search engine without AI in $1B settlement",
+      "link": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
+      "pubDate": "Wed, 16 Dec 2026 22:35:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+      "pubDate": "Wed, 16 Dec 2026 17:01:42 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "pubDate": "Wed, 16 Dec 2026 20:48:54 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "pubDate": "Wed, 16 Dec 2026 20:45:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "pubDate": "Wed, 16 Dec 2026 20:40:08 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "pubDate": "Wed, 16 Dec 2026 20:38:07 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "Jeffries releases AI &apos;bill of rights,&apos; laying out Democrats&apos; plan to regulate the technology",
       "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
@@ -56,21 +104,9 @@
       "source": "The Verge"
     },
     {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "pubDate": "2026-12-16T10:45:27-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "Amazon&#8217;s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
       "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
       "pubDate": "Wed, 16 Dec 2026 15:43:42 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "pubDate": "Wed, 16 Dec 2026 15:15:05 +0000",
       "source": "TechCrunch"
     },
     {
@@ -78,12 +114,6 @@
       "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
       "pubDate": "Wed, 16 Dec 2026 14:58:27 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "pubDate": "Wed, 16 Dec 2026 14:00:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over &apos;catastrophic&apos; risks",
@@ -140,18 +170,6 @@
       "source": "Axios"
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "pubDate": "Tue, 15 Dec 2026 23:48:41 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "pubDate": "Tue, 15 Dec 2026 23:35:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
       "link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
       "pubDate": "Tue, 15 Dec 2026 11:22:33 +0000",
@@ -162,24 +180,6 @@
       "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "pubDate": "Tue, 15 Dec 2026 11:03:14 +0000",
       "source": "The New York Times"
-    },
-    {
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Microsoft President discusses his warning of AI risks",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
-      "pubDate": "Tue, 15 Dec 2026 04:15:01 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "AI agents are inventing their own languages. Should humans worry?",
-      "link": "https://www.npr.org/2026/12/13/nx-s1-6071948/ai-agents-are-inventing-their-own-languages-should-humans-worry",
-      "pubDate": "Sun, 13 Dec 2026 07:15:49 -0500",
-      "source": "NPR"
     }
   ]
 }
