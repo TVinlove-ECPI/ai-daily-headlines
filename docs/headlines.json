@@ -1,11 +1,47 @@
 {
-  "updated_at": "2026-12-18T16:35:47.869Z",
+  "updated_at": "2026-12-18T22:40:31.030Z",
   "items": [
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "pubDate": "Fri, 18 Dec 2026 21:26:06 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
       "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "pubDate": "Fri, 18 Dec 2026 16:02:11 GMT",
+      "pubDate": "Fri, 18 Dec 2026 19:20:57 GMT",
       "source": "CNBC"
+    },
+    {
+      "title": "Scoop: Hassan targets Burgum over AI and data centers",
+      "link": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
+      "pubDate": "Fri, 18 Dec 2026 19:00:08 +0000",
+      "source": "Axios"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -20,12 +56,6 @@
       "source": "Wired"
     },
     {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "pubDate": "Fri, 18 Dec 2026 14:43:00 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "&apos;Artificial,&apos; ChatGPT&apos;s origin story, is the year&apos;s funniest horror or scariest comedy",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
       "pubDate": "Fri, 18 Dec 2026 09:01:47 -0500",
@@ -35,12 +65,6 @@
       "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
       "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
       "pubDate": "Fri, 18 Dec 2026 13:49:13 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "pubDate": "Fri, 18 Dec 2026 13:33:23 GMT",
       "source": "CNBC"
     },
     {
@@ -92,27 +116,15 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
       "source": "TechCrunch"
     },
     {
-      "title": "Anthropic announces new voice features, days after OpenAI&apos;s buzzy Skydive launch",
-      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "pubDate": "Thu, 17 Dec 2026 18:01:52 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Suno&#8217;s new Spin feature lets users remix AI music without writing prompts",
-      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "pubDate": "Thu, 17 Dec 2026 17:30:00 +0000",
       "source": "TechCrunch"
     },
     {
@@ -140,22 +152,10 @@
       "source": "NPR"
     },
     {
-      "title": "Google will allow students to use search engine without AI in $1B settlement",
-      "link": "https://www.washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement/",
-      "pubDate": "Wed, 16 Dec 2026 22:35:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
       "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
       "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
       "pubDate": "Wed, 16 Dec 2026 19:25:04 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology",
-      "link": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
-      "pubDate": "Wed, 16 Dec 2026 19:10:51 +0000",
-      "source": "The Washington Post"
     },
     {
       "title": "Exclusive: The hidden weak link in AI encryption upgrades",
@@ -167,12 +167,6 @@
       "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
       "link": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
       "pubDate": "Wed, 16 Dec 2026 10:00:07 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
-      "link": "https://www.axios.com/2026/12/16/mark-warner-senate-intelligence-ai-review-41",
-      "pubDate": "Wed, 16 Dec 2026 10:00:06 +0000",
       "source": "Axios"
     },
     {
