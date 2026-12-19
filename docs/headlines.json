@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-19T15:40:20.931Z",
+  "updated_at": "2026-12-19T21:56:34.560Z",
   "items": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "pubDate": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "pubDate": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "The security nightmare hiding inside OpenAI's Skydive",
       "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
@@ -134,28 +146,16 @@
       "source": "Wired"
     },
     {
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "source": "Wired"
-    },
-    {
       "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
       "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
       "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
       "source": "Wired"
     },
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "source": "TechCrunch"
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
     },
     {
       "title": "Anthropic reveals trove of biological targets identified by AI",
