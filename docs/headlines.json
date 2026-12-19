@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-18T22:40:31.030Z",
+  "updated_at": "2026-12-19T15:40:20.931Z",
   "items": [
+    {
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "pubDate": "Sat, 19 Dec 2026 15:07:24 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+      "link": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+      "pubDate": "Sat, 19 Dec 2026 15:05:51 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "pubDate": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "pubDate": "Sat, 19 Dec 2026 14:59:19 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "pubDate": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "pubDate": "Sat, 19 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "pubDate": "Sat, 19 Dec 2026 05:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "pubDate": "2026-12-18T18:04:08-05:00",
+      "source": "The Verge"
+    },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -68,18 +122,6 @@
       "source": "CNBC"
     },
     {
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "pubDate": "2026-12-18T08:00:03-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "How managers can coach their teams as AI changes the job",
-      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "pubDate": "Fri, 18 Dec 2026 12:36:59 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "pubDate": "Fri, 18 Dec 2026 12:00:00 +0000",
@@ -104,12 +146,6 @@
       "source": "Wired"
     },
     {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "pubDate": "Fri, 18 Dec 2026 10:30:00 +0000",
-      "source": "Wired"
-    },
-    {
       "title": "Thinking Machines launches its real-time AI model in limited preview",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "pubDate": "Fri, 18 Dec 2026 01:32:25 +0000",
@@ -119,12 +155,6 @@
       "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "pubDate": "Thu, 17 Dec 2026 18:29:37 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "pubDate": "Thu, 17 Dec 2026 18:00:08 +0000",
       "source": "TechCrunch"
     },
     {
@@ -146,34 +176,10 @@
       "source": "NPR"
     },
     {
-      "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
-      "pubDate": "Wed, 16 Dec 2026 18:19:17 -0500",
-      "source": "NPR"
-    },
-    {
       "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
       "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
       "pubDate": "Wed, 16 Dec 2026 19:25:04 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Exclusive: The hidden weak link in AI encryption upgrades",
-      "link": "https://www.axios.com/2026/12/16/ai-encryption-weak-link-software-vendors",
-      "pubDate": "Wed, 16 Dec 2026 10:20:19 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
-      "link": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
-      "pubDate": "Wed, 16 Dec 2026 10:00:07 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "pubDate": "Tue, 15 Dec 2026 11:03:14 +0000",
-      "source": "The New York Times"
     }
   ]
 }
