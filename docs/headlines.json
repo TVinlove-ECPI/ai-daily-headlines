@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-20T15:56:13.544Z",
+  "updated_at": "2026-12-20T22:12:20.061Z",
   "items": [
+    {
+      "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "pubDate": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "pubDate": "Sun, 20 Dec 2026 20:06:14 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "pubDate": "Sun, 20 Dec 2026 19:30:58 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "pubDate": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "pubDate": "Sun, 20 Dec 2026 16:10:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
+      "link": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "pubDate": "Sun, 20 Dec 2026 16:00:29 +0000",
+      "source": "The Washington Post"
+    },
     {
       "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
       "link": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
@@ -92,34 +128,10 @@
       "source": "TechCrunch"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "pubDate": "Fri, 18 Dec 2026 22:19:44 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
       "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "pubDate": "Fri, 18 Dec 2026 22:13:40 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "pubDate": "Fri, 18 Dec 2026 21:27:34 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "pubDate": "Fri, 18 Dec 2026 21:26:06 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "pubDate": "Fri, 18 Dec 2026 20:48:26 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -132,12 +144,6 @@
       "link": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
       "pubDate": "Fri, 18 Dec 2026 19:00:08 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "pubDate": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -174,12 +180,6 @@
       "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
       "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "Anthropic reveals trove of biological targets identified by AI",
-      "link": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
-      "pubDate": "Thu, 17 Dec 2026 17:19:21 +0000",
-      "source": "Axios"
     }
   ]
 }
