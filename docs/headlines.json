@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T21:56:34.560Z",
+  "updated_at": "2026-12-20T15:56:13.544Z",
   "items": [
+    {
+      "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
+      "link": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+      "pubDate": "Sun, 20 Dec 2026 15:39:05 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "America's competing visions of Jesus enter the AI age",
+      "link": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
+      "pubDate": "Sun, 20 Dec 2026 14:15:43 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "pubDate": "2026-12-20T06:59:15-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
+      "link": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
+      "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -60,12 +90,6 @@
       "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "pubDate": "Fri, 18 Dec 2026 23:43:27 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "pubDate": "2026-12-18T18:04:08-05:00",
-      "source": "The Verge"
     },
     {
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
@@ -146,12 +170,6 @@
       "source": "Wired"
     },
     {
-      "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
-      "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
-      "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
-      "source": "Wired"
-    },
-    {
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
       "pubDate": "Fri, 18 Dec 2026 11:00:00 +0000",
@@ -161,24 +179,6 @@
       "title": "Anthropic reveals trove of biological targets identified by AI",
       "link": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
       "pubDate": "Thu, 17 Dec 2026 17:19:21 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Shredded documents and silent conversations: Inside AI's age of exposure",
-      "link": "https://www.axios.com/2026/12/17/gpt-astra-lip-reading-shredded-documents-privacy",
-      "pubDate": "Thu, 17 Dec 2026 10:00:20 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Four states are suing AI giants. New Mexico&apos;s attorney general explains why",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
-      "pubDate": "Thu, 17 Dec 2026 04:26:44 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-      "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-      "pubDate": "Wed, 16 Dec 2026 19:25:04 +0000",
       "source": "Axios"
     }
   ]
