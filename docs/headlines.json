@@ -1,22 +1,106 @@
 {
-  "updated_at": "2026-12-22T01:14:44.072Z",
+  "updated_at": "2026-12-22T17:49:30.350Z",
   "items": [
     {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "pubDate": "Tue, 22 Dec 2026 00:32:05 GMT",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "pubDate": "Tue, 22 Dec 2026 17:41:51 GMT",
       "source": "CNBC"
+    },
+    {
+      "title": "Trump bets old laws can contain new AI threats",
+      "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "pubDate": "Tue, 22 Dec 2026 17:12:23 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "pubDate": "Tue, 22 Dec 2026 17:04:39 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "pubDate": "Tue, 22 Dec 2026 16:32:32 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "OpenAI agents wrote poetry and organized a &apos;wedding&apos;",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "pubDate": "Tue, 22 Dec 2026 11:12:09 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "pubDate": "Tue, 22 Dec 2026 08:30:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "pubDate": "2026-12-22T08:27:18-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "pubDate": "Tue, 22 Dec 2026 12:54:40 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Timothée Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "pubDate": "Tue, 22 Dec 2026 12:36:52 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "AI made 2026 stranger than science fiction. Here&apos;s why 2027 could be even weirder",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "pubDate": "Tue, 22 Dec 2026 06:00:00 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "pubDate": "Tue, 22 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "When Santa becomes a chatbot",
+      "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
+      "pubDate": "Tue, 22 Dec 2026 10:20:08 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+      "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "pubDate": "Tue, 22 Dec 2026 10:10:05 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "AI agents organize &apos;wedding,&apos; write poetry in the latest instance of misbehavior",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
+      "pubDate": "Tue, 22 Dec 2026 04:18:24 -0500",
+      "source": "NPR"
     },
     {
       "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
       "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
       "pubDate": "Mon, 21 Dec 2026 22:51:35 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
       "source": "CNBC"
     },
     {
@@ -50,58 +134,16 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "pubDate": "2026-12-21T14:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Timothée Chalamet draws praise from Democrats after his &apos;SNL&apos; call for AI guardrails",
-      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-      "pubDate": "Mon, 21 Dec 2026 18:45:08 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "pubDate": "Mon, 21 Dec 2026 18:13:37 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "pubDate": "Mon, 21 Dec 2026 18:05:35 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
       "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
       "pubDate": "Mon, 21 Dec 2026 16:06:33 +0000",
       "source": "The New York Times"
     },
     {
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "pubDate": "2026-12-21T10:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "pubDate": "Mon, 21 Dec 2026 14:37:49 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
       "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
       "pubDate": "Mon, 21 Dec 2026 13:45:22 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "pubDate": "Mon, 21 Dec 2026 13:15:01 GMT",
-      "source": "CNBC"
     },
     {
       "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
@@ -138,48 +180,6 @@
       "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
       "pubDate": "Sun, 20 Dec 2026 19:08:55 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails",
-      "link": "https://www.washingtonpost.com/entertainment/tv/2026/12/20/timothe-chalamets-snl-plea-ai-guardrails-gets-traction-with-democrats/",
-      "pubDate": "Sun, 20 Dec 2026 22:15:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
-      "link": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-      "pubDate": "Sun, 20 Dec 2026 16:00:29 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
-      "link": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
-      "pubDate": "Sun, 20 Dec 2026 15:39:05 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "America's competing visions of Jesus enter the AI age",
-      "link": "https://www.axios.com/2026/12/20/americas-competing-visions-jesus-ai-age-hollywood",
-      "pubDate": "Sun, 20 Dec 2026 14:15:43 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
-      "link": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
-      "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "The security nightmare hiding inside OpenAI's Skydive",
-      "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
-      "pubDate": "Sat, 19 Dec 2026 15:07:24 +0000",
-      "source": "Axios"
     }
   ]
 }
