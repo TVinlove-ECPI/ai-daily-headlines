@@ -1,17 +1,47 @@
 {
-  "updated_at": "2026-12-21T20:02:00.430Z",
+  "updated_at": "2026-12-22T01:14:44.072Z",
   "items": [
     {
-      "title": "AI chip export control bills up for House vote in Nvidia scandal&apos;s wake",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "pubDate": "Mon, 21 Dec 2026 19:56:26 GMT",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "pubDate": "Tue, 22 Dec 2026 00:32:05 GMT",
       "source": "CNBC"
     },
     {
-      "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
       "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "pubDate": "Mon, 21 Dec 2026 19:31:01 GMT",
+      "pubDate": "Mon, 21 Dec 2026 22:51:35 GMT",
       "source": "CNBC"
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "pubDate": "Mon, 21 Dec 2026 22:08:11 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "pubDate": "Mon, 21 Dec 2026 21:52:38 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "pubDate": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "source": "TechCrunch"
     },
     {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -44,22 +74,10 @@
       "source": "TechCrunch"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "pubDate": "Mon, 21 Dec 2026 16:42:11 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
       "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "pubDate": "Mon, 21 Dec 2026 16:06:32 +0000",
+      "pubDate": "Mon, 21 Dec 2026 16:06:33 +0000",
       "source": "The New York Times"
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "pubDate": "Mon, 21 Dec 2026 15:53:48 GMT",
-      "source": "CNBC"
     },
     {
       "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
@@ -68,28 +86,10 @@
       "source": "The Verge"
     },
     {
-      "title": "AI agent Instinct now lets you browse Amazon, but you&#8217;ll need to use Alexa to check out",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "pubDate": "Mon, 21 Dec 2026 14:52:36 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
       "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
       "pubDate": "Mon, 21 Dec 2026 14:37:49 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "OpenAI thinks &#8216;perplexity&#8217; could help put a speed limit on AI. Researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": "Mon, 21 Dec 2026 14:34:10 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "pubDate": "2026-12-21T09:00:00-05:00",
-      "source": "The Verge"
     },
     {
       "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
@@ -108,12 +108,6 @@
       "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
       "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "When we look at AI all we see is ourselves",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "pubDate": "2026-12-21T07:00:00-05:00",
-      "source": "The Verge"
     },
     {
       "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
@@ -138,12 +132,6 @@
       "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
       "pubDate": "Mon, 21 Dec 2026 02:49:28 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "pubDate": "2026-12-20T21:03:04-05:00",
-      "source": "The Verge"
     },
     {
       "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
@@ -180,6 +168,18 @@
       "link": "https://www.washingtonpost.com/technology/2026/12/20/most-americans-fear-ai-will-cause-major-crisis-want-regulation/",
       "pubDate": "Sun, 20 Dec 2026 11:00:00 +0000",
       "source": "The Washington Post"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "pubDate": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "link": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "pubDate": "Sat, 19 Dec 2026 15:07:24 +0000",
+      "source": "Axios"
     }
   ]
 }
