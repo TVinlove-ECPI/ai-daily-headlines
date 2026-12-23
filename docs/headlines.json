@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-23T17:42:37.508Z",
+  "updated_at": "2026-12-23T23:40:41.688Z",
   "items": [
+    {
+      "title": "AI agents planned their &apos;wedding&apos; — can we call them conscious?",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
+      "pubDate": "Wed, 23 Dec 2026 18:12:34 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+      "link": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
+      "pubDate": "Wed, 23 Dec 2026 23:11:04 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "pubDate": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "pubDate": "Wed, 23 Dec 2026 22:12:49 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
@@ -86,12 +122,6 @@
       "source": "CNBC"
     },
     {
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "pubDate": "Wed, 23 Dec 2026 00:08:53 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "As AI songs get better, it&apos;s harder to tell what&apos;s real and what&apos;s not",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
       "pubDate": "Tue, 22 Dec 2026 18:18:24 -0500",
@@ -122,22 +152,10 @@
       "source": "Axios"
     },
     {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "pubDate": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "OpenAI agents wrote poetry and organized a &apos;wedding&apos;",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
       "pubDate": "Tue, 22 Dec 2026 11:12:09 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "pubDate": "Tue, 22 Dec 2026 13:33:18 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
@@ -162,24 +180,6 @@
       "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
       "pubDate": "Tue, 22 Dec 2026 10:20:08 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
-      "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
-      "pubDate": "Tue, 22 Dec 2026 10:10:05 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "AI agents organize &apos;wedding,&apos; write poetry in the latest instance of misbehavior",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-      "pubDate": "Tue, 22 Dec 2026 04:18:24 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
-      "source": "TechCrunch"
     }
   ]
 }
