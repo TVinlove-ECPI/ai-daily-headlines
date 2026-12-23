@@ -1,10 +1,94 @@
 {
-  "updated_at": "2026-12-22T23:44:44.570Z",
+  "updated_at": "2026-12-23T17:42:37.508Z",
   "items": [
+    {
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "pubDate": "Wed, 23 Dec 2026 17:10:38 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "pubDate": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "pubDate": "2026-12-23T11:07:21-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "pubDate": "2026-12-23T10:13:22-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "pubDate": "2026-12-23T09:03:21-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "pubDate": "Wed, 23 Dec 2026 12:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+      "pubDate": "Wed, 23 Dec 2026 11:06:44 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+      "link": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+      "pubDate": "Wed, 23 Dec 2026 10:20:06 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+      "link": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
+      "pubDate": "Wed, 23 Dec 2026 10:15:46 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Why AI giants publicize their own nightmares",
+      "link": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+      "pubDate": "Wed, 23 Dec 2026 10:00:07 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
+      "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
+      "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "pubDate": "Wed, 23 Dec 2026 08:46:15 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "pubDate": "Wed, 23 Dec 2026 04:45:19 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
       "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "pubDate": "Tue, 22 Dec 2026 23:20:25 GMT",
+      "pubDate": "Wed, 23 Dec 2026 00:08:53 GMT",
       "source": "CNBC"
     },
     {
@@ -12,24 +96,6 @@
       "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
       "pubDate": "Tue, 22 Dec 2026 18:18:24 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "pubDate": "2026-12-22T17:54:35-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "pubDate": "Tue, 22 Dec 2026 22:38:03 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "pubDate": "Tue, 22 Dec 2026 21:20:19 GMT",
-      "source": "CNBC"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -42,12 +108,6 @@
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "pubDate": "Tue, 22 Dec 2026 20:43:51 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "pubDate": "2026-12-22T14:43:10-05:00",
-      "source": "The Verge"
     },
     {
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -68,12 +128,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "pubDate": "Tue, 22 Dec 2026 16:32:32 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "OpenAI agents wrote poetry and organized a &apos;wedding&apos;",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
       "pubDate": "Tue, 22 Dec 2026 11:12:09 -0500",
@@ -90,18 +144,6 @@
       "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
       "pubDate": "Tue, 22 Dec 2026 08:30:00 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "pubDate": "2026-12-22T08:27:18-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "pubDate": "Tue, 22 Dec 2026 12:54:40 GMT",
-      "source": "CNBC"
     },
     {
       "title": "AI made 2026 stranger than science fiction. Here&apos;s why 2027 could be even weirder",
@@ -134,52 +176,10 @@
       "source": "NPR"
     },
     {
-      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-      "pubDate": "Mon, 21 Dec 2026 22:51:35 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "pubDate": "Mon, 21 Dec 2026 21:55:48 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "pubDate": "Mon, 21 Dec 2026 21:52:38 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "pubDate": "Mon, 21 Dec 2026 21:35:40 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "pubDate": "Mon, 21 Dec 2026 16:06:33 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
-      "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-      "pubDate": "Mon, 21 Dec 2026 13:45:22 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "pubDate": "Mon, 21 Dec 2026 12:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "pubDate": "Mon, 21 Dec 2026 10:45:00 +0000",
-      "source": "Wired"
     }
   ]
 }
