@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-24T17:31:28.828Z",
+  "updated_at": "2026-12-24T23:23:03.482Z",
   "items": [
+    {
+      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+      "pubDate": "Thu, 24 Dec 2026 17:41:50 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "pubDate": "Thu, 24 Dec 2026 19:09:46 +0000",
+      "source": "The New York Times"
+    },
     {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
@@ -122,12 +140,6 @@
       "source": "CNBC"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "pubDate": "Wed, 23 Dec 2026 16:43:29 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
@@ -168,18 +180,6 @@
       "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "pubDate": "Tue, 22 Dec 2026 18:00:43 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "Trump bets old laws can contain new AI threats",
-      "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-      "pubDate": "Tue, 22 Dec 2026 17:12:23 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "OpenAI agents wrote poetry and organized a &apos;wedding&apos;",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-      "pubDate": "Tue, 22 Dec 2026 11:12:09 -0500",
-      "source": "NPR"
     }
   ]
 }
