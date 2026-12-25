@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-24T23:23:03.482Z",
+  "updated_at": "2026-12-25T17:28:48.717Z",
   "items": [
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
@@ -41,12 +53,6 @@
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "pubDate": "2026-12-24T08:08:03-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "pubDate": "2026-12-24T05:50:37-05:00",
       "source": "The Verge"
     },
     {
@@ -116,12 +122,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "pubDate": "Wed, 23 Dec 2026 22:12:49 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "pubDate": "Wed, 23 Dec 2026 18:51:10 +0000",
@@ -132,12 +132,6 @@
       "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "pubDate": "Wed, 23 Dec 2026 17:10:38 GMT",
-      "source": "CNBC"
     },
     {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
@@ -180,6 +174,12 @@
       "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "pubDate": "Tue, 22 Dec 2026 18:00:43 +0000",
       "source": "Wired"
+    },
+    {
+      "title": "Trump bets old laws can contain new AI threats",
+      "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "pubDate": "Tue, 22 Dec 2026 17:12:23 +0000",
+      "source": "Axios"
     }
   ]
 }
