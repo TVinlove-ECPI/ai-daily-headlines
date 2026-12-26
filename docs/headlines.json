@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-25T23:22:13.144Z",
+  "updated_at": "2026-12-26T16:45:25.971Z",
   "items": [
+    {
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "pubDate": "Sat, 26 Dec 2026 15:31:45 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Congress \"literally can't keep up\" with all the AI bills",
+      "link": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "pubDate": "Sat, 26 Dec 2026 12:00:12 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Workers don't want to be AI's fall guy",
+      "link": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+      "pubDate": "Sat, 26 Dec 2026 11:30:07 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "She sold her likeness to an AI firm — then watched her bot go viral",
+      "link": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "Faith leaders warn AI personhood would harm society",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -32,12 +68,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "pubDate": "Thu, 24 Dec 2026 19:09:46 +0000",
-      "source": "The New York Times"
-    },
-    {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "pubDate": "Thu, 24 Dec 2026 16:38:02 +0000",
@@ -66,18 +96,6 @@
       "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
       "pubDate": "Thu, 24 Dec 2026 10:30:07 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "They’re top AI researchers. Their favorite AI no longer wants to help.",
-      "link": "https://www.washingtonpost.com/technology/2026/12/24/theyre-top-ai-researchers-their-favorite-ai-no-longer-wants-help/",
-      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
-      "title": "A liberal coalition pledges to make 2028 candidates commit to AI regulation",
-      "link": "https://www.washingtonpost.com/technology/2026/12/24/liberal-coalition-pledges-make-2028-candidates-commit-ai-regulation/",
-      "pubDate": "Thu, 24 Dec 2026 10:00:00 +0000",
-      "source": "The Washington Post"
     },
     {
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
@@ -128,12 +146,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "pubDate": "Wed, 23 Dec 2026 18:12:10 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
@@ -168,18 +180,6 @@
       "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
       "pubDate": "Tue, 22 Dec 2026 18:18:24 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "pubDate": "Tue, 22 Dec 2026 18:00:43 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Trump bets old laws can contain new AI threats",
-      "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
-      "pubDate": "Tue, 22 Dec 2026 17:12:23 +0000",
-      "source": "Axios"
     }
   ]
 }
