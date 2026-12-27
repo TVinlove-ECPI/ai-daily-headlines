@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-27T17:15:30.935Z",
+  "updated_at": "2026-12-27T22:48:41.716Z",
   "items": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "AI is done waiting for your prompts, heralding a new era",
       "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
@@ -96,12 +102,6 @@
       "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "pubDate": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
