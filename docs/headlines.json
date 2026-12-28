@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-27T22:48:41.716Z",
+  "updated_at": "2026-12-28T21:19:56.484Z",
   "items": [
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "pubDate": "Mon, 28 Dec 2026 20:02:19 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "pubDate": "Mon, 28 Dec 2026 19:08:14 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "pubDate": "2026-12-28T10:13:10-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "pubDate": "2026-12-28T08:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "pubDate": "2026-12-28T07:30:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "pubDate": "2026-12-28T07:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "How to master AI's five parallel universes",
+      "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+      "pubDate": "Mon, 28 Dec 2026 10:30:06 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "pubDate": "Mon, 28 Dec 2026 08:55:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "pubDate": "Mon, 28 Dec 2026 01:31:56 -0500",
+      "source": "NPR"
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "pubDate": "Mon, 28 Dec 2026 03:51:54 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -28,7 +94,7 @@
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
       "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "pubDate": "Sat, 26 Dec 2026 15:31:45 +0000",
+      "pubDate": "Sat, 26 Dec 2026 15:31:46 +0000",
       "source": "The New York Times"
     },
     {
@@ -44,22 +110,10 @@
       "source": "Axios"
     },
     {
-      "title": "She sold her likeness to an AI firm — then watched her bot go viral",
-      "link": "https://www.washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
-      "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
-      "source": "The Washington Post"
-    },
-    {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "pubDate": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "Faith leaders warn AI personhood would harm society",
@@ -86,28 +140,10 @@
       "source": "NPR"
     },
     {
-      "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "pubDate": "Thu, 24 Dec 2026 22:32:42 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "pubDate": "Thu, 24 Dec 2026 16:38:02 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "pubDate": "2026-12-24T08:08:03-05:00",
-      "source": "The Verge"
     },
     {
       "title": "Santa's new helpers: Robots, AI and autonomous trucks",
@@ -128,21 +164,9 @@
       "source": "NPR"
     },
     {
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "pubDate": "Thu, 24 Dec 2026 06:41:17 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
       "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
       "pubDate": "Thu, 24 Dec 2026 06:00:02 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "pubDate": "Wed, 23 Dec 2026 23:58:09 GMT",
       "source": "CNBC"
     },
     {
@@ -156,30 +180,6 @@
       "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
-      "link": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-      "pubDate": "Wed, 23 Dec 2026 10:20:06 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
-      "link": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
-      "pubDate": "Wed, 23 Dec 2026 10:15:46 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face",
-      "link": "https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/",
-      "pubDate": "Wed, 23 Dec 2026 10:00:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "As AI songs get better, it&apos;s harder to tell what&apos;s real and what&apos;s not",
-      "link": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
-      "pubDate": "Tue, 22 Dec 2026 18:18:24 -0500",
-      "source": "NPR"
     }
   ]
 }
