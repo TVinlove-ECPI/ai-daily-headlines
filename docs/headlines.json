@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-29T02:14:40.536Z",
+  "updated_at": "2026-12-29T18:29:21.662Z",
   "items": [
+    {
+      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+      "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "pubDate": "Tue, 29 Dec 2026 18:04:35 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Cyber stocks are up on Alphabet&apos;s AI breach — plus, our next moves on Anthropic, SpaceX",
+      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "pubDate": "Tue, 29 Dec 2026 16:16:00 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "pubDate": "Tue, 29 Dec 2026 16:11:44 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "pubDate": "Tue, 29 Dec 2026 16:05:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "link": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "pubDate": "Tue, 29 Dec 2026 15:57:08 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "pubDate": "Tue, 29 Dec 2026 15:55:32 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "pubDate": "Tue, 29 Dec 2026 15:45:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "pubDate": "2026-12-29T08:57:14-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "pubDate": "2026-12-29T08:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "pubDate": "2026-12-29T06:11:29-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Get Ready for AI in Your Brain",
+      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "pubDate": "Tue, 29 Dec 2026 10:10:07 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "The year that AI broke mathematics",
+      "link": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/",
+      "pubDate": "Tue, 29 Dec 2026 10:00:00 +0000",
+      "source": "The Washington Post"
+    },
     {
       "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -32,30 +110,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "pubDate": "2026-12-28T10:13:10-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "pubDate": "2026-12-28T08:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "The year AI broke our faith in the written world",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "pubDate": "2026-12-28T07:30:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "The AI race to where?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "pubDate": "2026-12-28T07:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "How to master AI's five parallel universes",
       "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
       "pubDate": "Mon, 28 Dec 2026 10:30:06 +0000",
@@ -68,28 +122,10 @@
       "source": "NPR"
     },
     {
-      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "pubDate": "Mon, 28 Dec 2026 03:51:54 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "pubDate": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "AI is done waiting for your prompts, heralding a new era",
       "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
       "pubDate": "Sun, 27 Dec 2026 13:55:38 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "pubDate": "Sat, 26 Dec 2026 21:30:32 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
@@ -140,46 +176,10 @@
       "source": "NPR"
     },
     {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "pubDate": "Thu, 24 Dec 2026 16:34:28 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Santa's new helpers: Robots, AI and autonomous trucks",
-      "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
-      "pubDate": "Thu, 24 Dec 2026 10:30:07 +0000",
-      "source": "Axios"
-    },
-    {
       "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
       "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
       "source": "NPR"
-    },
-    {
-      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
-      "pubDate": "Thu, 24 Dec 2026 04:47:59 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "pubDate": "Thu, 24 Dec 2026 06:00:02 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "AI agents planned their &apos;wedding&apos; — can we call them conscious?",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
-      "pubDate": "Wed, 23 Dec 2026 18:12:34 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "pubDate": "Wed, 23 Dec 2026 10:30:00 +0000",
-      "source": "Wired"
     }
   ]
 }
