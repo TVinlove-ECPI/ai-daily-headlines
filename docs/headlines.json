@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-30T00:16:03.306Z",
+  "updated_at": "2026-12-30T18:13:51.245Z",
   "items": [
+    {
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "pubDate": "Wed, 30 Dec 2026 17:20:35 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "pubDate": "Wed, 30 Dec 2026 16:14:52 +0000",
+      "source": "The New York Times"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "pubDate": "Wed, 30 Dec 2026 15:27:00 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "pubDate": "2026-12-30T09:28:47-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "This one number explains fears of the AI boom going bust",
+      "link": "https://www.washingtonpost.com/technology/2026/12/30/this-one-number-explains-fears-ai-boom-going-bust/",
+      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "pubDate": "2026-12-30T09:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "pubDate": "Wed, 30 Dec 2026 13:33:31 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "pubDate": "2026-12-30T08:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "pubDate": "2026-12-30T07:00:00-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "pubDate": "2026-12-30T06:00:48-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "source": "Wired"
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "pubDate": "Wed, 30 Dec 2026 10:31:09 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "AI models are teaching themselves to drive real cars",
+      "link": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+      "pubDate": "Wed, 30 Dec 2026 10:20:05 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "pubDate": "Wed, 30 Dec 2026 02:28:17 +0000",
+      "source": "Axios"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -62,28 +146,10 @@
       "source": "TechCrunch"
     },
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "pubDate": "2026-12-29T08:57:14-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "pubDate": "2026-12-29T08:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "Get Ready for AI in Your Brain",
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "pubDate": "Tue, 29 Dec 2026 11:00:00 +0000",
       "source": "Wired"
-    },
-    {
-      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
-      "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
-      "pubDate": "Tue, 29 Dec 2026 10:10:07 +0000",
-      "source": "Axios"
     },
     {
       "title": "The year that AI broke mathematics",
@@ -104,18 +170,6 @@
       "source": "TechCrunch"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "pubDate": "Mon, 28 Dec 2026 20:33:01 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-      "pubDate": "Mon, 28 Dec 2026 20:02:19 GMT",
-      "source": "CNBC"
-    },
-    {
       "title": "How to master AI's five parallel universes",
       "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
       "pubDate": "Mon, 28 Dec 2026 10:30:06 +0000",
@@ -125,60 +179,6 @@
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
       "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
       "pubDate": "Mon, 28 Dec 2026 01:31:56 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "AI is done waiting for your prompts, heralding a new era",
-      "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-      "pubDate": "Sun, 27 Dec 2026 13:55:38 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "pubDate": "Sat, 26 Dec 2026 15:31:46 +0000",
-      "source": "The New York Times"
-    },
-    {
-      "title": "Congress \"literally can't keep up\" with all the AI bills",
-      "link": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
-      "pubDate": "Sat, 26 Dec 2026 12:00:12 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Workers don't want to be AI's fall guy",
-      "link": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
-      "pubDate": "Sat, 26 Dec 2026 11:30:07 +0000",
-      "source": "Axios"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "pubDate": "Sat, 26 Dec 2026 10:30:00 +0000",
-      "source": "Wired"
-    },
-    {
-      "title": "Faith leaders warn AI personhood would harm society",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "pubDate": "Fri, 25 Dec 2026 17:23:20 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "pubDate": "Fri, 25 Dec 2026 12:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "pubDate": "Fri, 25 Dec 2026 01:00:01 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
-      "pubDate": "Thu, 24 Dec 2026 17:41:50 -0500",
       "source": "NPR"
     }
   ]
