@@ -1,22 +1,46 @@
 {
-  "updated_at": "2026-12-29T18:29:21.662Z",
+  "updated_at": "2026-12-30T00:16:03.306Z",
   "items": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "pubDate": "2026-12-29T17:44:41-05:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "pubDate": "Tue, 29 Dec 2026 22:24:58 GMT",
+      "source": "CNBC"
+    },
+    {
+      "title": "Sanders invites Big Tech CEOs to testify over AI concerns",
+      "link": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/",
+      "pubDate": "Tue, 29 Dec 2026 22:00:00 +0000",
+      "source": "The Washington Post"
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "pubDate": "Tue, 29 Dec 2026 21:08:46 GMT",
+      "source": "CNBC"
+    },
     {
       "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
       "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "pubDate": "Tue, 29 Dec 2026 18:04:35 +0000",
+      "pubDate": "Tue, 29 Dec 2026 19:17:00 +0000",
       "source": "The New York Times"
     },
     {
       "title": "Cyber stocks are up on Alphabet&apos;s AI breach — plus, our next moves on Anthropic, SpaceX",
       "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
       "pubDate": "Tue, 29 Dec 2026 16:16:00 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "pubDate": "Tue, 29 Dec 2026 16:11:44 GMT",
       "source": "CNBC"
     },
     {
@@ -30,12 +54,6 @@
       "link": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
       "pubDate": "Tue, 29 Dec 2026 15:57:08 +0000",
       "source": "Axios"
-    },
-    {
-      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "pubDate": "Tue, 29 Dec 2026 15:55:32 GMT",
-      "source": "CNBC"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -53,12 +71,6 @@
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "pubDate": "2026-12-29T08:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "pubDate": "2026-12-29T06:11:29-05:00",
       "source": "The Verge"
     },
     {
@@ -102,12 +114,6 @@
       "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
       "pubDate": "Mon, 28 Dec 2026 20:02:19 GMT",
       "source": "CNBC"
-    },
-    {
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "pubDate": "Mon, 28 Dec 2026 19:08:14 +0000",
-      "source": "TechCrunch"
     },
     {
       "title": "How to master AI's five parallel universes",
@@ -173,12 +179,6 @@
       "title": "AI chatbots quickly abandon safe medical advice when pushed, study finds",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6089081/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
       "pubDate": "Thu, 24 Dec 2026 17:41:50 -0500",
-      "source": "NPR"
-    },
-    {
-      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-      "pubDate": "Thu, 24 Dec 2026 05:00:00 -0500",
       "source": "NPR"
     }
   ]
