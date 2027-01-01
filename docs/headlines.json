@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-31T18:22:26.644Z",
+  "updated_at": "2027-01-01T00:07:05.479Z",
   "items": [
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "pubDate": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn&#8217;t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "pubDate": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "source": "TechCrunch"
+    },
     {
       "title": "2026 was the year that AI became impossible to ignore",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
@@ -74,12 +86,6 @@
       "source": "The Verge"
     },
     {
-      "title": "The year AI hacked it all",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "pubDate": "2026-12-30T07:00:00-05:00",
-      "source": "The Verge"
-    },
-    {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
       "pubDate": "Wed, 30 Dec 2026 11:00:00 +0000",
@@ -108,12 +114,6 @@
       "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "pubDate": "Wed, 30 Dec 2026 00:02:26 +0000",
       "source": "TechCrunch"
-    },
-    {
-      "title": "Sanders invites Big Tech CEOs to testify over AI concerns",
-      "link": "https://www.washingtonpost.com/politics/2026/12/29/sanders-invites-big-tech-ceos-testify-over-ai-concerns/",
-      "pubDate": "Tue, 29 Dec 2026 22:00:00 +0000",
-      "source": "The Washington Post"
     },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
@@ -158,18 +158,6 @@
       "source": "Wired"
     },
     {
-      "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
-      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "pubDate": "Mon, 28 Dec 2026 22:30:28 +0000",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "pubDate": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "source": "TechCrunch"
-    },
-    {
       "title": "How to master AI's five parallel universes",
       "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
       "pubDate": "Mon, 28 Dec 2026 10:30:06 +0000",
@@ -180,6 +168,18 @@
       "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
       "pubDate": "Mon, 28 Dec 2026 01:31:56 -0500",
       "source": "NPR"
+    },
+    {
+      "title": "AI is done waiting for your prompts, heralding a new era",
+      "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "pubDate": "Sun, 27 Dec 2026 13:55:38 +0000",
+      "source": "Axios"
+    },
+    {
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "pubDate": "Sat, 26 Dec 2026 15:31:46 +0000",
+      "source": "The New York Times"
     }
   ]
 }
